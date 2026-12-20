@@ -13,19 +13,19 @@ A personalized, interactive static birthday celebration built with React 19, Vit
 
 ## Local Development
 
-**Requirements:** Node.js `>=20.19.0` or `>=22.12.0` (Node 22 pinned in `.node-version`).
+**Requirements:** Node.js `22.x` (pinned in `.node-version` and `package.json` `engines`).
 
 ```bash
-# Install dependencies (using the committed bun.lock)
-bun install
+# Install dependencies (using the committed package-lock.json)
+npm ci
 
 # Start development server
-bun run dev
+npm run dev
 
 # Type-check and build for production
-bun run lint
-bun run build
-bun run preview
+npm run lint
+npm run build
+npm run preview
 ```
 
 ## Deploying to Vercel
@@ -36,8 +36,8 @@ This project is a **100% static frontend application**. No backend server, datab
 | --- | --- |
 | **Framework Preset** | Vite |
 | **Root Directory** | `./` |
-| **Install Command** | `bun install` (auto-detected from `bun.lock`) |
-| **Build Command** | `bun run build` (or `vite build`) |
+| **Install Command** | `npm ci` (uses the committed `package-lock.json`) |
+| **Build Command** | `npm run build` |
 | **Output Directory** | `dist` |
 | **Node.js Version** | `22.x` (pinned via `.node-version` and `package.json`) |
 | **Environment Variables** | **None required** (do **not** add `GEMINI_API_KEY` or other secrets to Vercel) |
